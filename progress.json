@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:55:10.192Z",
+  "generated_at": "2026-11-29T16:55:52.858Z",
   "items": {
     "math:354": {
       "kind": "math",
@@ -270,6 +270,19 @@
       "path": "problems/1101-select-all-rows",
       "first_solved_at": "2026-11-29T16:55:09.603Z",
       "last_pushed_at": "2026-11-29T16:55:09.603Z",
+      "language": "sql",
+      "lines": 4
+    },
+    "problem:1102": {
+      "kind": "problem",
+      "id": "1102",
+      "title": "Select specific columns",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1102",
+      "path": "problems/1102-select-specific-columns",
+      "first_solved_at": "2026-11-29T16:55:52.121Z",
+      "last_pushed_at": "2026-11-29T16:55:52.121Z",
       "language": "sql",
       "lines": 4
     }
