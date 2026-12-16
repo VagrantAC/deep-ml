@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:43:33.066Z",
+  "generated_at": "2026-12-16T17:44:48.096Z",
   "items": {
     "math:354": {
       "kind": "math",
@@ -361,6 +361,19 @@
       "path": "problems/1107-count-rows-per-group",
       "first_solved_at": "2026-12-16T17:43:29.938Z",
       "last_pushed_at": "2026-12-16T17:43:29.938Z",
+      "language": "sql",
+      "lines": 4
+    },
+    "problem:1108": {
+      "kind": "problem",
+      "id": "1108",
+      "title": "Average per group",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1108",
+      "path": "problems/1108-average-per-group",
+      "first_solved_at": "2026-12-16T17:44:44.695Z",
+      "last_pushed_at": "2026-12-16T17:44:44.695Z",
       "language": "sql",
       "lines": 4
     }
