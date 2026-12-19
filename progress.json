@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:28:45.887Z",
+  "generated_at": "2026-12-19T05:32:04.531Z",
   "items": {
     "math:354": {
       "kind": "math",
@@ -425,9 +425,9 @@
       "url": "https://www.deep-ml.com/problems/1222",
       "path": "problems/1222-gradient-of-a-square-with-autograd",
       "first_solved_at": "2026-12-19T05:28:42.537Z",
-      "last_pushed_at": "2026-12-19T05:28:42.537Z",
+      "last_pushed_at": "2026-12-19T05:32:01.826Z",
       "language": "python",
-      "lines": 14
+      "lines": 16
     }
   }
 }
