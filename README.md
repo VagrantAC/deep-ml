@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**35** solved · 28 problems · 0 labs · 7 math · 0 intuition
+**36** solved · 28 problems · 1 labs · 7 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -40,6 +40,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Least-Norm Solution of an Underdetermined System](https://www.deep-ml.com/problems/1777) | medium | 2026-11-30 | [solution](problems/1777-least-norm-solution-of-an-underdetermined-system) |
 | [Partitioned Inverse via Schur Complements](https://www.deep-ml.com/problems/1775) | medium | 2026-11-28 | [solution](problems/1775-partitioned-inverse-via-schur-complements) |
 | [Woodbury, Sherman-Morrison and the Determinant Lemma](https://www.deep-ml.com/problems/1774) | medium | 2026-11-28 | [solution](problems/1774-woodbury-sherman-morrison-and-the-determinant-lemma) |
+
+## Labs
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Fit Linear Regression with Autograd](https://www.deep-ml.com/labs/9ff596ea-672e-4101-9ce4-0856c55b62c9) | medium | 2026-12-19 | [solution](labs/9ff596ea-672e-4101-9ce4-0856c55b62c9-fit-linear-regression-with-autograd) |
 
 ## Math
 
